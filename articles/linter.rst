@@ -20,7 +20,8 @@ can be opened via ``View | Problems`` menu item).
 
 Settings
 --------
-To learn more about the settings, refer to :doc:`/articles/configuration`.
+All linter settings are described in :doc:`/articles/configuration`. To compare
+linting tools in general, see :doc:`/tools/linters`.
 
 Supported Linters
 -----------------

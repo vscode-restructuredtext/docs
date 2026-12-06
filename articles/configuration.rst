@@ -3,7 +3,8 @@ Configuration
 
 By `Lex Li`_
 
-This article shows how to configure the extension.
+This article shows how to configure the extension. Live preview and
+IntelliSense are configured in :doc:`Esbonio </tools/esbonio>`.
 
 Sample Project
 --------------
@@ -36,11 +37,10 @@ Now this project is opened in Visual Studio Code.
 
    For information, please refer to :doc:`/articles/prerequisites`.
 
-Live Preview
-------------
-.. danger:: Starting from version 190.1.17, this feature is removed. You will
-   be recommended to install Esbonio extension instead. To learn more about how
-   to configure Esbonio, you can visit `this site <https://docs.esbon.io>`_.
+.. raw:: html
+
+   <span id="live-preview"></span>
+   <span id="linting"></span>
 
 Linter
 ------
@@ -93,9 +93,15 @@ setting below to change the behavior with the values onType, onSave, and off,
         "restructuredtext.linter.run": "onType"
     }
 
-Linter rstchck Settings
-:::::::::::::::::::::::
-To be added.
+.. raw:: html
+
+   <span id="linter-rstchck-settings"></span>
+
+Linter rstcheck Settings
+::::::::::::::::::::::::
+``rstcheck`` reads its own `configuration files
+<https://rstcheck.readthedocs.io/en/latest/usage/config/>`_. Extra command line
+arguments can be passed with ``restructuredtext.linter.rstcheck.extraArgs``.
 
 Linter doc8 Settings
 ::::::::::::::::::::

@@ -1,9 +1,10 @@
 Live Preview
 ============
 
-.. important:: Starting from version 190.1.17, this feature is removed. You will
-   be recommended to install Esbonio extension instead. To learn more about how
-   to configure Esbonio, you can visit `this site <https://docs.esbon.io>`_.
+Live preview is provided by the Esbonio extension, which the reStructuredText
+extension recommends. It replaced the built-in preview in version 190.1.17.
+
+See :doc:`/tools/esbonio` to get started.
 
 Related Resources
 -----------------

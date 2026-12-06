@@ -1,0 +1,15 @@
+/* Rendered half of the rst-example directive. */
+.rst-example-result.docutils.container {
+    border: 1px solid var(--color-background-border);
+    border-radius: 0.3rem;
+    padding: 0 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.rst-example-result::before {
+    content: "Result";
+    display: block;
+    font-size: var(--font-size--small);
+    color: var(--color-foreground-muted);
+    padding-top: 0.5rem;
+}

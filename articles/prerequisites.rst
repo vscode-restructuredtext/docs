@@ -18,11 +18,11 @@ advance on desktop.
    .. note:: ``pyenv`` and ``pyenv-win`` are recommended to manage multiple Python
       versions on the same machine.
 
-   .. note:: You can refer to `Python official page <https://devguide.python.org/devcycle/#end-of-life-branches>`_
+   .. note:: You can refer to `Python official page <https://devguide.python.org/versions/>`_
       to learn which versions should not be used.
 
-   .. note:: Latest steps on how to install Python and Sphinx, please refer to
-      `this article <https://docs.readthedocs.io/en/latest/getting_started.html#in-rst>`_.
+   .. note:: To install Sphinx once Python is ready, see
+      :doc:`/sphinx/getting-started`.
 
 #. Once Python is installed, make it available to this extension via either
    option. After changing the selected interpreter, reload the Visual Studio
@@ -53,13 +53,6 @@ advance on desktop.
         Python versions on the same machine so that you can switch easily among
         them.
 
-   * Option 3: Use VSCode setting ``python.pythonPath`` to tell this extension
-     where to locate Python.
-
-     .. note::
-        This setting is not recommended because Microsoft Python extension is
-        moving away from this setting.
-
 Virtual Environments
 --------------------
 
@@ -82,9 +75,8 @@ Python virtual environment is partially supported,
 
 Install Esbonio Language Server for Live Preview and IntelliSense
 -----------------------------------------------------------------
-.. danger:: Starting from version 190.1.17, this requirement is removed. You
-   will be recommended to install Esbonio extension instead. To learn more
-   about how to configure Esbonio, you must visit `this site <https://docs.esbon.io/en/latest/lsp/getting-started.html>`_.
+No separate installation is needed. Install the Esbonio extension, as
+described in :doc:`/tools/esbonio`.
 
 Install rstformat for Formatter
 -------------------------------

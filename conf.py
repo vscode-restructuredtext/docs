@@ -35,6 +35,7 @@ extensions = [
     'sphinx_sitemap',
     "sphinx_copybutton",
     'notfound.extension',
+    'rst_example',
 ]
 
 notfound_urls_prefix = "/restructuredtext/"
@@ -146,6 +147,7 @@ html_theme_options = {
 }
 
 html_css_files = [
+    "custom.css",
     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/fontawesome.min.css",
     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/solid.min.css",
     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/brands.min.css",
@@ -156,7 +158,7 @@ html_css_files = [
 
 # The name for this set of Sphinx documents.  If None, it defaults to
 # "<project> v<release> documentation".
-html_title = "reStructuredText for VS Code Documentation"
+html_title = "reStructuredText Guide"
 
 # A shorter title for the navigation bar.  Default is the same as html_title.
 #html_short_title = None
@@ -392,7 +394,7 @@ epub_exclude_files = ['search.html']
 feed_num_items = 15
 feed_skip_regex = '(.)*index'
 feed_base_url = 'https://docs.lextudio.com/restructuredtext/'
-feed_description = 'reStructuredText for VS Code Documentation'
+feed_description = 'reStructuredText Guide'
 feed_author = 'LeXtudio Inc.'
 
 def setup(app):

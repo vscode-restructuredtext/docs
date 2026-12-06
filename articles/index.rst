@@ -1,5 +1,13 @@
-Articles
---------
+VS Code Extension
+=================
+
+.. raw:: html
+
+   <span id="articles"></span>
+
+Reference documentation for the reStructuredText extension for Visual Studio
+Code by LeXtudio. For an overview and installation steps, see
+:doc:`/tools/vscode`.
 
 .. toctree::
    :titlesonly:
@@ -7,14 +15,11 @@ Articles
    prerequisites
    configuration
    shortcuts
-   preview
-   linter
-   intellisense
    section
    snippets
-   development
+   linter
+   preview
+   intellisense
    troubleshooting
-   background
-   history
    ecosystem
-   thirdparties
+   background

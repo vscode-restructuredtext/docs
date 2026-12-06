@@ -1,83 +1,75 @@
-.. documentation master file, created by
-   sphinx-quickstart on Sat Dec 19 17:51:25 2015.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
+.. meta::
+   :description: Learn reStructuredText: tutorial, syntax reference, Sphinx guides and editor tools.
 
 .. _index:
 
-reStructuredText Ecosystem in Visual Studio Code
-================================================
-Visual Studio Code is a modern code editor for developers and more. To enable very good editing experience for a programming language, the following features are critical and necessary,
+reStructuredText Guide
+======================
 
-* Syntax Highlighting (via `dependent extension <https://marketplace.visualstudio.com/items?itemName=trond-snekvik.simple-rst>`_ by Trond Snekvik)
-* Code Snippets
-* Editor Enhancement
-* Formatter
-* Linter
-* IntelliSense (via `dependent extension <https://marketplace.visualstudio.com/items?itemName=swyddfa.esbonio>`_ by Alex Carney)
-* Live Preview (via `dependent extension <https://marketplace.visualstudio.com/items?itemName=swyddfa.esbonio>`_ by Alex Carney)
+reStructuredText (RST) is a plain text markup language that stays readable as
+source and turns into HTML, PDF, ePub and other formats. It is the markup of
+Docutils, the default markup of Sphinx, and is used by the Python
+documentation, the Linux kernel documentation and many other projects.
 
-.. note:: Linting and formatting on desktop require Python 3.11 or above.
-   Since release 190.4.14 they are also available in Visual Studio Code for
-   the Web through a bundled Python runtime, without a local installation.
+.. rst-example::
 
-In recent years, different extension authors have collaborated to make sure reStructuredText language is well supported in VS Code.
+   A paragraph with *emphasis*, **strong text** and ``literal text``.
 
-The starting point is the reStructuredText extension by LeXtudio Inc., which provides the basic features and also prompts to install all other necessary ones.
+   * Lists are written the way you would type them in an email.
+   * Links look like this: `Docutils <https://docutils.sourceforge.io/>`_.
 
-.. image:: _static/main.gif
-   :alt: screenshot
+   .. tip:: Directives such as this one add richer content.
 
-Getting Started
----------------
-Install the stable version from `Visual Studio Code Marketplace <https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext>`_ .
+Where to start
+--------------
 
-#. Upgrade to Visual Studio Code 1.82.0 or above.
-#. Switch to the Extensions view by clicking the fifth icon in the left most
-   bar.
-#. Type "restructuredtext" in the search box and hit Enter key.
-#. Click "Install" button to install "reStructuredText" extension.
+* **New to reStructuredText:** :doc:`learn/what-is-rst`, then the
+  :doc:`learn/quickstart`.
+* **Looking up syntax:** the :doc:`reference/cheatsheet` and the
+  :doc:`reference/index`.
+* **Something renders wrong:** :doc:`reference/common-errors`.
+* **Building a documentation site:** :doc:`sphinx/getting-started`.
+* **Choosing tools and editors:** :doc:`tools/index`.
 
-.. note:: If you want to stay on the edge, you can install Visual Studio Code
-   Insider and then install the prerelease version of this extension.
+.. _getting-started:
 
-You can go through the follow articles to better understand the various
-features,
+Using the VS Code extension?
+----------------------------
+
+Install the `reStructuredText extension
+<https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext>`_
+and see :doc:`tools/vscode`, or go straight to:
+
+* :doc:`articles/prerequisites`
+* :doc:`articles/configuration`
+* :doc:`articles/troubleshooting`
+
+.. raw:: html
+
+   <span id="restructuredtext-ecosystem-in-visual-studio-code"></span>
+   <span id="license"></span>
+   <span id="acknowledgements"></span>
+   <span id="logo"></span>
+   <span id="linter"></span>
+   <span id="live-preview"></span>
+   <span id="intellisense"></span>
 
 .. toctree::
-   :titlesonly:
+   :hidden:
 
-   Visit Docs Home <https://docs.lextudio.com>
-   articles/index
-   Support Services <https://docs.lextudio.com/support>
+   learn/index
+   reference/index
+   sphinx/index
+   tools/index
+   VS Code Extension <articles/index>
+
+.. toctree::
+   :hidden:
+   :caption: About
+
+   articles/history
+   articles/development
+   articles/thirdparties
    privacy
-
-Frequent Asked Questions can be found `here <https://github.com/vscode-restructuredtext/vscode-restructuredtext/issues?q=is%3Aissue+label%3A%22faq+candidate%22+>`_.
-
-License
--------
-The reStructuredText extension is licensed under the MIT License.
-
-Please see :doc:`/articles/thirdparties` for details on the third-party files
-that we include with releases of this project.
-
-Acknowledgements
-----------------
-
-Logo
-^^^^
-The project logo comes from `Legendora Icon <http://raindropmemory.deviantart.com/art/Legendora-Icon-Set-118999011>`_
-by `Teekatas Suwannakrua <http://raindropmemory.deviantart.com/>`_.
-
-Linter
-^^^^^^
-The linter support is based on `Cody Hoover's ruby-linter <https://marketplace.visualstudio.com/items?itemName=hoovercj.ruby-linter>`_.
-
-Live Preview
-^^^^^^^^^^^^
-The initial idea was brought from `Thomas Haakon Townsend's ReStructured Text Previewer <https://marketplace.visualstudio.com/items?itemName=tht13.rst-vscode>`_,
-but soon after moving fully to Sphinx, this extension becomes its own beast.
-
-IntelliSense
-^^^^^^^^^^^^
-The IntelliSense support is provided by the `Esbonio Language Server <https://github.com/swyddfa/esbonio>`_.
+   Visit Docs Home <https://docs.lextudio.com>
+   Support Services <https://docs.lextudio.com/support>
