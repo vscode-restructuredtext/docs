@@ -22,6 +22,11 @@ jobs:
       - name: Upgrade locked dependencies
         run: uv lock --upgrade
 
+      - name: Verify the build with the new versions
+        run: |
+          uv run sphinx-build -W -b html . _build/html
+          uv run python _tools/check_legacy_links.py _build/html
+
       - name: Commit changes
         run: |
           if git diff --quiet -- uv.lock; then
