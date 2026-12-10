@@ -18,3 +18,8 @@ dependencies = [
 ]
 
 # This project is a documentation site; no build backend needed for distribution.
+
+# Cloudflare Pages runs "pip install ." before the build command. Without this, setuptools finds the content folders,
+# takes them for packages and stops.
+[tool.setuptools]
+packages = []
